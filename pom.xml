@@ -7,11 +7,11 @@
 
     <modelVersion>4.0.0</modelVersion>
 
-    <groupId>rahulshettyacademy</groupId>
-    <artifactId>SeleniumFrameworkDesign</artifactId>
+    <groupId>vahidFlipkart</groupId>
+    <artifactId>FlipkartFrameworkDesign</artifactId>
     <version>0.0.1-SNAPSHOT</version>
 
-    <name>SeleniumFrameworkDesign</name>
+    <name>FlipkartFrameworkDesign</name>
 
     <!-- Java 21 Compatible -->
     <properties>
@@ -85,7 +85,7 @@
     <!-- TEST PROFILES -->
     <profiles>
 
-        <!-- Regression -->
+        <!-- Regression 
         <profile>
             <id>Regression</id>
             <build>
@@ -103,8 +103,9 @@
                 </plugins>
             </build>
         </profile>
+        -->
 
-        <!-- Purchase -->
+        <!-- Purchase 
         <profile>
             <id>Purchase</id>
             <build>
@@ -122,8 +123,8 @@
                 </plugins>
             </build>
         </profile>
-
-        <!-- Cucumber -->
+-->
+        <!-- Cucumber 
         <profile>
             <id>CucumberTests</id>
             <build>
@@ -141,8 +142,10 @@
                 </plugins>
             </build>
         </profile>
+        
+        -->
 
-        <!-- Error Validation -->
+        <!-- Error Validation 
         <profile>
             <id>ErrorValidation</id>
             <build>
@@ -160,6 +163,8 @@
                 </plugins>
             </build>
         </profile>
+        
+        -->
 
     </profiles>
 
